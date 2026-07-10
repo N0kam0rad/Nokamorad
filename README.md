@@ -2,7 +2,7 @@
 
 # Tamara Richards
 
-### Solutions Engineer · AI Builder · Product Storyteller · *(almost)CEO*
+### Solutions Engineer · AI Builder · Product Storyteller · *The(almost)CEO*
 
 I turn fuzzy ideas, voice notes, personal problems, and “wait, this should exist” moments into demoable products with AI.
 
